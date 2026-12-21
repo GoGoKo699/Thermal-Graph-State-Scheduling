@@ -1,0 +1,22 @@
+# Thermal Graph-State Scheduling
+
+> An operational separation between preparing the same mixed, labeled thermal graph state with a common order and selecting the order with the classical preparation branch.
+
+## Authoritative science
+
+- [Model and scope](science/model.md): thermal graph states, one-time labeled output, coherent memory, fixed and flexible orders, global half-trace error.
+- [Thermal ensemble](science/thermal-ensemble.md): active-mask decomposition, graph components, Pauli corrections, size cap and no postselection.
+- [Scheduling converse](science/scheduling-converse.md): prefix Schmidt number, induced crossing matching, corrected Bell tests and robust witness.
+- [Schedule entropy](science/schedule-entropy.md): commuting witnesses, subsets of orders, menu size and actual entropy.
+- [Graph families](science/graph-families.md): expanders, square lattice, subcritical tails, planar separator ordering, and fixed-length subdivision at every fixed witness-positive finite temperature.
+- [Connected science route](science/README.md).
+
+The fixed-order lower bound allows arbitrary ideal source channels with classical records and no reinteraction. The flexible memory values are upper bounds, not exact minima. The schedule-dependent preparation is unconditional at the labeled quantum marginal. Do not treat order as branch-independent, price receiver routing as source memory, or claim hardware speedups.
+
+## Learning and verification
+
+- [Learning guide](learning/README.md): one educational source, bridge, exactly 30 project-intrinsic milestones and a worked example.
+- [Related work](references/RELATED_WORK.md): established ingredients and comparison scope.
+- [Verification](verification/README.md): finite checks, expected output and limits.
+
+The analytical proofs own asymptotic theorems. Finite checks are not a proof of those theorems or an exhaustive priority search.
