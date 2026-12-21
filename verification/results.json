@@ -1,0 +1,103 @@
+{
+  "bell_and_menu": {
+    "all_pairs_success_probability": 0.276281640625,
+    "candidate_all_menu_exact_upper_bound": 0.25,
+    "candidate_all_menu_intersection_probability": 0.06249999999999997,
+    "candidate_single_menu_event_probability": 0.2499999999999999,
+    "candidate_single_menu_exact_upper_bound": 0.55,
+    "corrected_pullback_max_entry_error": 0.0,
+    "cross_matching_commutator_max_entry": 0.0,
+    "matching_size": 2,
+    "single_pair_success_probability": 0.525625,
+    "t": 0.45,
+    "target_intersection_probability": 0.1452205373535156,
+    "target_intersection_union_lower_bound": -0.44743671875000013,
+    "uncorrected_negative_control_frobenius_difference": 4.898979485566356
+  },
+  "finite_cut_matching_examples": [
+    {
+      "balanced_cuts_checked": 20,
+      "graph": "hexagon",
+      "minimum_crossing_edges": 2,
+      "minimum_greedy_induced_matching": 1
+    },
+    {
+      "balanced_cuts_checked": 20,
+      "graph": "K3,3",
+      "minimum_crossing_edges": 5,
+      "minimum_greedy_induced_matching": 1
+    },
+    {
+      "balanced_cuts_checked": 126,
+      "graph": "3x3 grid",
+      "minimum_crossing_edges": 4,
+      "minimum_greedy_induced_matching": 1
+    }
+  ],
+  "schmidt_rank_all_pass": [
+    {
+      "all_pass": 0.12499999999999994,
+      "all_pass_bound": 0.125,
+      "max_subset_excess": 0.0,
+      "mgf": 3.4216284919391353,
+      "mgf_bound": 3.4216284919391384,
+      "schmidt_rank": 1
+    },
+    {
+      "all_pass": 0.24999999999999992,
+      "all_pass_bound": 0.25,
+      "max_subset_excess": 0.0,
+      "mgf": 4.572580638431865,
+      "mgf_bound": 6.843256983878277,
+      "schmidt_rank": 2
+    },
+    {
+      "all_pass": 0.5000000000000001,
+      "all_pass_bound": 0.5,
+      "max_subset_excess": 2.220446049250313e-16,
+      "mgf": 6.110684939706161,
+      "mgf_bound": 13.686513967756554,
+      "schmidt_rank": 4
+    },
+    {
+      "all_pass": 1.0,
+      "all_pass_bound": 1.0,
+      "max_subset_excess": 0.0,
+      "mgf": 8.16616991256765,
+      "mgf_bound": 27.373027935513107,
+      "schmidt_rank": 8
+    }
+  ],
+  "status": "passed",
+  "thermal_ensemble_and_capped_schedule": [
+    {
+      "actual_fallback_half_trace_error": 0.1863816412472453,
+      "capped_distinct_orders": 22,
+      "capped_schedule_entropy_bits": 3.8895965638586825,
+      "component_cap": 2,
+      "component_factorization_max_amplitude_error": 1.1102230246251565e-16,
+      "ensemble_max_entry_error": 1.734723475976807e-17,
+      "mask_entropy_bits": 4.963872269939041,
+      "n": 5,
+      "oversized_mask_probability": 0.19136250000000002,
+      "schedule_entropy_bits": 4.478815022680923,
+      "t": 0.45,
+      "uncapped_distinct_orders": 27
+    },
+    {
+      "actual_fallback_half_trace_error": 0.14169679143154287,
+      "capped_distinct_orders": 48,
+      "capped_schedule_entropy_bits": 5.045437162625743,
+      "component_cap": 3,
+      "component_factorization_max_amplitude_error": 1.1102230246251565e-16,
+      "ensemble_max_entry_error": 1.214306433183765e-17,
+      "mask_entropy_bits": 5.95664672392685,
+      "n": 6,
+      "oversized_mask_probability": 0.143624390625,
+      "schedule_entropy_bits": 5.646856512414133,
+      "t": 0.45,
+      "uncapped_distinct_orders": 58
+    }
+  ],
+  "tolerance": 2e-12
+}
