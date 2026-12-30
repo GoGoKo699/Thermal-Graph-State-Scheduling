@@ -2,15 +2,15 @@
 
 **Can choosing the order of labeled quantum outputs from classical randomness replace an extensive coherent register?** A finite-temperature graph state gives an affirmative example. Outputs are inaccessible after emission, but the source may select the emission order from its classical ensemble sample.
 
-For Hamiltonian $`H_G=-J\sum_v K_v`$, put $`t=\tanh(\beta J)`$. On three-regular expanders, at fixed $`\sqrt2-1\lt t\lt1/2`$, the optimal fixed-order memory is $`\Theta(N)`$ at constant half-trace error strictly below one. Flexible preparation uses only $`O(\log(N/\epsilon))`$ peak live qubits and $`O(N)`$ ideal Clifford gates. On square grids the fixed-order and flexible bounds are $`\Theta(\sqrt N)`$ and $`O(\sqrt{\log(N/\epsilon)})`$ respectively. Fixed-length edge subdivision extends both separations to every fixed $`\sqrt2-1\lt t\lt1`$ on temperature-dependent graph families.
+For Hamiltonian $`H_G=-J\sum_v K_v`$`, put `$`t=\tanh(\beta J)`$`. On three-regular expanders, at fixed `$`\sqrt2-1\lt t\lt1/2`$`, the optimal fixed-order memory is `$`\Theta(N)`$` at constant half-trace error strictly below one. Flexible preparation uses only `$`O(\log(N/\epsilon))`$` peak live qubits and `$`O(N)`$` ideal Clifford gates. On square grids the fixed-order and flexible bounds are `$`\Theta(\sqrt N)`$` and `$`O(\sqrt{\log(N/\epsilon)})`$` respectively. Fixed-length edge subdivision extends both separations to every fixed `$`\sqrt2-1\lt t\lt1`$ on temperature-dependent graph families.
 
-The strongest conclusion compares arbitrary order menus. Suppose every permutation has an induced crossing matching of size $`m`$ across some prefix. For $`1/2\lt a\lt f=((1+t)/2)^2`$, any protocol with memory dimension $`2^q`$, using at most $`K`$ distinct permutations and approaching the target within half trace distance $`\epsilon`$, obeys
+The strongest conclusion compares arbitrary order menus. Suppose every permutation has an induced crossing matching of size $`m`$` across some prefix. For `$`1/2\lt a\lt f=((1+t)/2)^2`$`, any protocol with memory dimension `$`2^q`$`, using at most `$`K`$` distinct permutations and approaching the target within half trace distance `$`\epsilon`$, obeys
 
 ```math
 \epsilon+K e^{-m d(a\Vert f)}+2^q e^{-m d(a\Vert1/2)}\ge1.
 ```
 
-Here $`d`$ is binary relative entropy in natural logarithms. Moreover, sublinear-in-$`m`$ coherent memory forces actual order entropy $`H_2(\Pi)=\Omega(m)`$ in bits. On expanders $`m=\Omega(N)`$, and this entropy order is attained by the flexible construction. The converse permits arbitrary instruments, measurement and unlimited classical records.
+Here $`d`$` is binary relative entropy in natural logarithms. Moreover, sublinear-in-`$`m`$` coherent memory forces actual order entropy `$`H_2(\Pi)=\Omega(m)`$` in bits. On expanders `$`m=\Omega(N)`$, and this entropy order is attained by the flexible construction. The converse permits arbitrary instruments, measurement and unlimited classical records.
 
 | Question | Account |
 | --- | --- |
