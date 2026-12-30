@@ -9,7 +9,7 @@ Adopt the [sequential source model](model.md). Let Π be the realized permutatio
 Suppose every permutation admits a prefix with an induced crossing matching of m edges. Fix one such matching deterministically for each permutation π. Set
 
 ```math
-f=((1+t)/2)^2,\quad 1/2<a<f,\qquad
+f=((1+t)/2)^2,\quad 1/2\lt a\lt f,\qquad
 d_0=d(a\Vert 1/2),\quad d_1=d(a\Vert f)
 ```
 
