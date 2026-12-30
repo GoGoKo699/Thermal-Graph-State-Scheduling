@@ -23,3 +23,7 @@ Here $`d`$ is binary relative entropy in natural logarithms. Moreover, sublinear
 The construction inherits the thermal percolation decomposition. The contribution is the operational separation between one common order and classically selected orders for the same mixed-state target, together with the robust menu and entropy restriction via a common commuting test. Bell-success projectors from different cuts pull back to the same graph-stabilizer eigenbasis.
 
 The flexible bounds are upper bounds, not optimality claims. Rare-event fallback is included in the unconditional trace error; without it the exact construction has the stated expected memory but not a sublinear hard cap. The target is the unconditional labeled quantum marginal, not a conditional state given the schedule or a recipient-facing fixed temporal order.
+
+## What the output reveals about the order
+
+On degree-three expanders in the temperature window above, any generator with sublinear coherent memory leaves linearly many bits of information about its order in the labeled qubits. A single joint stabilizer measurement reveals that much mutual information even when the receiver never sees the timing record. [Derivation and checks](order-information.md)

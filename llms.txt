@@ -20,3 +20,7 @@ The fixed-order lower bound allows arbitrary ideal source channels with classica
 - [Verification](verification/README.md): finite checks, expected output and limits.
 
 The analytical proofs own asymptotic theorems. Finite checks are not a proof of those theorems or an exhaustive priority search.
+
+## What the output reveals about the order
+
+[Scientific result](science/order-information.md) — On degree-three expanders in the temperature window above, any generator with sublinear coherent memory leaves linearly many bits of information about its order in the labeled qubits. A single joint stabilizer measurement reveals that much mutual information even when the receiver never sees the timing record. [Numerical check](verification/check_order_information.py).
