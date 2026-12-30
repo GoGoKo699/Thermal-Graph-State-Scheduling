@@ -44,6 +44,10 @@ f=\left(\frac{1+t}{2}\right)^2\gt\frac12.
 
 A source with coherent interface dimension $`D`$ has Schmidt number at most $`D`$ across its prefix cut. A Bell-count witness distinguishes the target from any state below that budget at fixed global accuracy. The witnesses pull back to the original commuting stabilizers, so their joint test also bounds mixtures of many schedules. This is why a large classical schedule menu, rather than just an improved single ordering, is necessary.
 
+## What the output reveals about the order
+
+On degree-three expanders in the temperature window above, any generator with sublinear coherent memory leaves linearly many bits of information about its order in the labeled qubits. A single joint stabilizer measurement reveals that much mutual information even when the receiver never sees the timing record. [Derivation and checks](science/order-information.md)
+
 ## Read the science
 
 | Question | Account |

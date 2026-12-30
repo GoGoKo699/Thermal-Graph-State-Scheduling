@@ -394,3 +394,5 @@ in the scientific account.
 **Conceptual connection.** The same labeled mixed target admits low-memory preparation with branch-dependent order, while a fixed order or restricted schedule entropy is obstructed. Receiver buffering, fixed routing, total classical processing, and a target correlated with a prescribed schedule record are different resource questions.
 
 **Canonical sources.** [Model](../science/model.md); [Thermal ensemble](../science/thermal-ensemble.md); [Scheduling converse](../science/scheduling-converse.md); [Schedule entropy](../science/schedule-entropy.md); [Graph families](../science/graph-families.md); [anchor bridge](WATROUS_BRIDGE.md) (anchor bridge plus all scientific results).
+
+**Further synthesis.** Why can a high-entropy schedule still reveal nothing in principle? Use the simultaneous stabilizer readout to separate that possibility from the actual low-memory expander regime. Contrast excluding most prior mass with identifying a unique schedule. [Derivation](../science/order-information.md)
